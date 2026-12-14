@@ -69,7 +69,7 @@ export default function Divider() {
         title={<>Split bills, <span className="em-accent">not friendships.</span></>}
         lede="Divider is a mobile-first web app for shared expenses: trips, flats and Friday lunches. Add who paid for what, and it works out who owes whom and the payments needed to settle up. It is live, in rupees, and anyone can try it without signing up."
         meta={[
-          { k: 'Role', v: 'Product, design and build' },
+          { k: 'Role', v: 'Product, design and AI-assisted build' },
           { k: 'Period', v: 'December 2026' },
           { k: 'Status', v: 'Live, with a public demo' },
           { k: 'Stack', v: 'Next.js · TypeScript · Postgres' },
@@ -144,6 +144,7 @@ export default function Divider() {
             <span className="eyebrow">How it’s built</span>
             <h2 className="h2">A real app, not a mock-up.</h2>
             <p className="body-secondary measure">Shared groups update for everyone: open group and home screens refresh themselves every ten seconds, so a friend’s new expense appears without a reload.</p>
+            <p className="body-secondary measure">Built with AI-assisted coding. I set the scope, made the product decisions above and directed each change; an AI coding assistant (Claude Code) wrote and tested the code to that direction.</p>
           </div>
           <div>
             <ul className="plain-list">
