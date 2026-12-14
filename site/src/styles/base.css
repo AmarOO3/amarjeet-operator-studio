@@ -177,6 +177,9 @@ button { font: inherit; color: inherit; }
 .tag--target { color: #e6cf8f; border-color: rgba(230, 207, 143, .4); }
 .tag--sim { color: var(--accent-hover); border-color: rgba(124, 141, 255, .45); }
 .tag--pending { color: var(--text-muted); }
+.tag--live { color: #7fe0b8; border-color: rgba(127, 224, 184, .45); }
+.tag--live::before { box-shadow: 0 0 8px #7fe0b8; animation: pulse 2.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .tag--live::before { animation: none; } }
 
 /* Reveal */
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s var(--ease), transform .7s var(--ease); }

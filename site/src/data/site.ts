@@ -9,6 +9,12 @@ export const contact = {
   webonacci: 'https://www.webonacci.in/',
 }
 
+/** Divider: a live product, so both links are public and verified. */
+export const divider = {
+  live: 'https://divider-money-split.vercel.app',
+  code: 'https://github.com/AmarOO3/DIVIDER---MoneySplit',
+}
+
 export const nav = [
   { to: '/work/indo-metaforge', label: 'Indo Metaforge' },
   { to: '/work/webonacci', label: 'Webonacci' },

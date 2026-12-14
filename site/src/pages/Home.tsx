@@ -5,6 +5,7 @@ import Tag from '../components/Tag'
 import { GearArt } from '../diagrams/Gear'
 import { sims } from '../data/simulations'
 import { usePageMeta } from '../hooks'
+import { divider } from '../data/site'
 
 const capabilities = ['Founder’s Office', 'Strategy & Operations', 'Business Operations', 'Cross-functional execution']
 
@@ -104,6 +105,24 @@ export default function Home() {
                   <li key={s.slug}><Link to={`/work/founders-find/${s.slug}`}>{s.title}</Link></li>
                 ))}
               </ul>
+            </Reveal>
+
+            <Reveal className="feature feature--dv spot" delay={150}>
+              <div className="dv-card__body feature__body">
+                <div className="feature__tags"><span className="eyebrow eyebrow--muted">Product build · Personal project</span><Tag kind="live">Live</Tag></div>
+                <h3 className="h3 feature__title"><Link to="/work/divider" className="dv-card__title">Divider</Link></h3>
+                <p className="dv-card__hook">Split bills, not friendships.</p>
+                <p className="body-secondary">A mobile-first app for splitting shared expenses in rupees, with no ads and no daily limits: shared groups with invite links, five ways to split a bill, and simplified settle-up.</p>
+                <div className="dv-card__actions">
+                  <Link className="link-arrow" to="/work/divider">Read the build <Arrow /></Link>
+                  <a className="link-arrow" href={divider.live} target="_blank" rel="noopener noreferrer">Try the live demo <Arrow /><span className="visually-hidden"> (opens in a new tab)</span></a>
+                </div>
+              </div>
+              <Link to="/work/divider" className="dv-card__art" tabIndex={-1} aria-hidden="true">
+                <img src="/assets/divider/Divider_Group.webp" alt="" width={780} height={1688} loading="lazy" />
+                <img src="/assets/divider/Divider_Home.webp" alt="" width={780} height={1688} loading="lazy" />
+                <img src="/assets/divider/Divider_Add_Expense.webp" alt="" width={780} height={1688} loading="lazy" />
+              </Link>
             </Reveal>
           </div>
         </div>

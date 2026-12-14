@@ -11,6 +11,7 @@ import Webonacci from './pages/Webonacci'
 import FoundersFind from './pages/FoundersFind'
 import Simulation from './pages/Simulation'
 import NotFound from './pages/NotFound'
+import Divider from './pages/Divider'
 
 function ScrollManager() {
   const { pathname, hash } = useLocation()
@@ -63,6 +64,7 @@ export default function App() {
           <Route path="/work/webonacci" element={<Webonacci />} />
           <Route path="/work/founders-find" element={<FoundersFind />} />
           <Route path="/work/founders-find/:slug" element={<Simulation />} />
+          <Route path="/work/divider" element={<Divider />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

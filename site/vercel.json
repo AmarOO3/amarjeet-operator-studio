@@ -5,7 +5,7 @@
   "outputDirectory": "dist",
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/work/(indo-metaforge|webonacci|founders-find)", "destination": "/index.html" },
+    { "source": "/work/(indo-metaforge|webonacci|founders-find|divider)", "destination": "/index.html" },
     { "source": "/work/indo-metaforge/(strategic-market-entry|manufacturing-website|inventory-management)", "destination": "/index.html" },
     { "source": "/work/founders-find/(the-first-monday|the-fork|the-monday-memo)", "destination": "/index.html" }
   ],
